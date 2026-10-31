@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi World! I'm Ananda salwa pratama 👋<br>Informatics Engineering student focused on completing their studies with top grades.🚀<br><br>👯 Open to internship collaborations<br>📫 Reach me on Instagram: @anandasalwapratama<br>⚡ Fun fact: I love sports, especially jogging. It helps me feel fresh after coding all day
 
 
